@@ -1,1 +1,24 @@
-{"name":"GHEOS HRV","short_name":"GHEOS HRV","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f1f6f7","theme_color":"#087e75","description":"Registro HRV Polar H10 y evaluación funcional","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "GHEOS HRV",
+  "short_name": "GHEOS HRV ES",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f6f7",
+  "theme_color": "#087e75",
+  "description": "Registro HRV Polar H10 y evaluación funcional",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
