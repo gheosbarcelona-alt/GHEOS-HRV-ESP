@@ -1,0 +1,1 @@
+ES: Informe imprimible desde Resultados o Historial. Abre la vista previa y usa Imprimir/Guardar PDF. Los cuestionarios mostrados son los últimos guardados, y se indican sus fechas. Las pruebas con datos reales deben hacerse en un entorno con privacidad adecuada.

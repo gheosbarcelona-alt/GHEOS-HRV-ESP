@@ -1,0 +1,18 @@
+GHEOS HRV — PWA española v1.4 (26/11/2026)
+
+Novedades:
+- Indicador tipo aguja para GHEOS-12.
+- Indicadores tipo aguja para BPQ-SF: síntomas autonómicos y conciencia corporal por separado.
+- Leyenda de síntomas BPQ-SF: «Intervalo de normalidad», «Moderados» y «Excesivos». IMPORTANTE: estas etiquetas y sus intervalos son convenciones GRÁFICAS para el prototipo, no límites clínicos o puntos de corte validados.
+- STAI-6 conserva su marcador y puntuación; colores verde / rojo / gris como en la propuesta visual.
+- El informe imprimible muestra las métricas y los nuevos indicadores.
+
+La conexión Polar H10, las preguntas y la puntuación de todos los cuestionarios no se han modificado.
+
+INSTALACIÓN: Descomprime y sustituye todos los archivos de la versión anterior; actualiza la página (Ctrl+Mayús+R). Para Bluetooth usa Chrome/Edge compatibles bajo HTTPS. La carpeta puede abrirse localmente para revisar el diseño sin Bluetooth.
+
+ANTES DE ACTUALIZAR: exporta y guarda una copia de los registros existentes desde la aplicación. Los datos pueden no acompañar al archivo si cambia la ruta local o el dominio.
+
+PROTECCIÓN DE DATOS: Versión piloto de almacenamiento local; no introducir datos clínicos identificables sin medidas de seguridad y cumplimiento normativo.
+
+Comprobaciones: sintaxis JS, elementos del DOM y cálculos de visualización verificados mediante pruebas programáticas con datos simulados. Conexión BLE y comportamiento visual físico del navegador no validados en esta sesión.
